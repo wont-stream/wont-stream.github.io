@@ -1,0 +1,14 @@
+/* OLED Midnight — Phoenix */
+
+/* @mode dark */
+
+:root {
+  --bg-tertiary: #000000;
+  --bg-secondary: #000000;
+  --bg-primary: #000000;
+  --bg-elevated: #0d0d0d;
+  --accent-color: #7289da;
+  --text-normal: #f2f2f2;
+  --text-muted: #8c8c8c;
+  --ui-border-color: #1c1c1c;
+}
